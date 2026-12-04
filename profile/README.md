@@ -12,6 +12,7 @@
 
 | 工具 | 定位 | 技术栈 |
 |------|------|--------|
+| **[NShell](../NShell/)** | 自研协议模块化 C2 框架（agent 管理、listener 调度、交互终端、文件管理、屏幕、隧道代理） | Go · Vue 3 |
 | **[NekoC2](../NekoC2/)** | 自研协议模块化 C2 框架（agent 管理、任务下发、交互终端、文件管理、截图） | Java · C · Rust · Electron |
 | **[NekoGate](../NekoGate/)** | 自研协议内网穿透 + 五种流量伪装 | Rust · React · Ant Design |
 | **[NekoVWrap](../NekoVWrap/)** | vshell REALITY 流量包装器（原生 agent 零改动 · 出站伪装 · Web 面板一键管理） | Go · React |
